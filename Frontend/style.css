@@ -1,0 +1,32 @@
+.box
+{
+    width: 120px;
+    height: 100px;
+    background: grey;
+    padding: 10px;
+    border: 5px solid black;
+    text-align: center;
+    position: absolute;
+    top: 10px;
+    left: 800px;
+}
+
+.circle
+{
+    width: 120px;
+    height: 100px;
+    background: grey;
+    padding: 10px;
+    border: 5px solid black;
+    text-align: center;
+    position: absolute;
+    top: 200px;
+    left: 1300px;
+    border-radius: 100%;
+}
+
+#offset
+{
+    margin-top: 750px;
+    margin-left: 600px;
+}
